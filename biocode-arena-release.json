@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "ea608177084ede1bc626df582ecb2112916251f24d9dcb6cf97bd99a1ae86d89",
+  "bench": "homology",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.337 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T102000206030_homology_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-5",
+    "prompt_sha256": "0f80824ea13aeed93bba67d03f3c9407307f746fa3e2258ca44e96e17d9eec2e",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "Spindrift"
+}
